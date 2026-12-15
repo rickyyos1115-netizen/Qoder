@@ -1,0 +1,5 @@
+# 本專案為純前端靜態網頁遊戲（HTML5 / CSS3 / Vanilla JavaScript），
+# 執行遊戲本身「不需要」安裝任何第三方 Python 套件。
+#
+# 若您需要使用 Python 啟動本機測試伺服器（例如執行 `python -m http.server 8000`），
+# 僅需使用 Python 3 標準函式庫即可，無額外依賴需求。
